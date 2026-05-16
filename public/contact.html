@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – Sweet Food</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="contact">
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon"><i class="fa-solid fa-seedling"></i></div>
+      <span class="logo-text">Sweet Food</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"        class="nav-link" data-nav="home">Home</a></li>
+      <li><a href="about.html"        class="nav-link" data-nav="about">About</a></li>
+      <li><a href="availability.html" class="nav-link" data-nav="availability">Food Available</a></li>
+      <li><a href="add-food.html"     class="nav-link" data-nav="add-food">Add Food</a></li>
+      <li><a href="enquiry.html"      class="nav-link" data-nav="enquiry">Enquiry</a></li>
+      <li><a href="contact.html"      class="nav-link" data-nav="contact">Contact</a></li>
+    </ul>
+    <a href="add-food.html" class="nav-cta">Donate Food</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <button class="drawer-close" id="drawerClose"><i class="fa-solid fa-xmark"></i></button>
+    <ul>
+      <li><a href="index.html"        class="drawer-link">Home</a></li>
+      <li><a href="about.html"        class="drawer-link">About</a></li>
+      <li><a href="availability.html" class="drawer-link">Food Available</a></li>
+      <li><a href="add-food.html"     class="drawer-link">Add Food</a></li>
+      <li><a href="enquiry.html"      class="drawer-link">Enquiry</a></li>
+      <li><a href="contact.html"      class="drawer-link">Contact</a></li>
+    </ul>
+  </div>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero page-hero-sm">
+    <div class="page-hero-content">
+      <p class="section-eyebrow" style="color:var(--amber-lt)">Get In Touch</p>
+      <h1 class="page-hero-title">Let's talk<br /><em>food.</em></h1>
+      <p class="page-hero-desc">Have questions, partnership ideas, or just want to say hello? Our team is always happy to connect.</p>
+    </div>
+    <div class="ph-deco">
+      <span class="ph-icon ph-i1"><i class="fa-solid fa-envelope"></i></span>
+      <span class="ph-icon ph-i2"><i class="fa-solid fa-phone"></i></span>
+      <span class="ph-icon ph-i3"><i class="fa-solid fa-location-dot"></i></span>
+      <span class="ph-icon ph-i4"><i class="fa-brands fa-instagram"></i></span>
+    </div>
+  </section>
+
+  <!-- CONTACT LAYOUT -->
+  <section class="contact-page-section">
+    <div class="container">
+      <div class="contact-page-grid">
+
+        <!-- Left: Contact Info -->
+        <div class="contact-info-col" data-scroll-reveal>
+
+          <div class="contact-info-card">
+            <h3>Contact Details</h3>
+            <div class="ci-item">
+              <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <p class="ci-label">Email Us</p>
+                <a href="mailto:hello@sweetfood.org" class="ci-value">hello@sweetfood.org</a>
+              </div>
+            </div>
+            <div class="ci-item">
+              <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <p class="ci-label">Call Us</p>
+                <a href="tel:+919000000000" class="ci-value">+91 90000 00000</a>
+              </div>
+            </div>
+            <div class="ci-item">
+              <div class="ci-icon"><i class="fa-solid fa-clock"></i></div>
+              <div>
+                <p class="ci-label">Working Hours</p>
+                <p class="ci-value">Mon–Sat: 8 AM – 8 PM</p>
+              </div>
+            </div>
+            <div class="ci-item">
+              <div class="ci-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <p class="ci-label">Based In</p>
+                <p class="ci-value">Coimbatore, Tamil Nadu, India</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social links -->
+          <div class="contact-social-card">
+            <h4>Follow Our Journey</h4>
+            <div class="social-links">
+              <a href="#" class="sl-item" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+                <span>Instagram</span>
+              </a>
+              <a href="#" class="sl-item" aria-label="Facebook">
+                <i class="fa-brands fa-facebook"></i>
+                <span>Facebook</span>
+              </a>
+              <a href="#" class="sl-item" aria-label="X Twitter">
+                <i class="fa-brands fa-x-twitter"></i>
+                <span>Twitter / X</span>
+              </a>
+              <a href="#" class="sl-item" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a href="#" class="sl-item" aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+                <span>YouTube</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Map placeholder -->
+          <div class="contact-map">
+            <div class="map-placeholder">
+              <i class="fa-solid fa-map-location-dot"></i>
+              <p>Coimbatore, Tamil Nadu</p>
+              <span>Interactive map coming soon</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Contact Form -->
+        <div class="contact-form-col" data-scroll-reveal>
+          <div class="form-card">
+            <div class="form-card-header">
+              <div class="form-card-icon"><i class="fa-solid fa-message"></i></div>
+              <div>
+                <h2>Send a Message</h2>
+                <p>We'll reply within 24 hours</p>
+              </div>
+            </div>
+
+            <form id="contactPageForm" novalidate>
+              <div class="form-group">
+                <label for="ct-name">Full Name <span class="req-star">*</span></label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-user"></i>
+                  <input type="text" id="ct-name" placeholder="Your name" />
+                </div>
+                <span class="field-error" id="ct-name-err"></span>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="ct-email">Email Address <span class="req-star">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" id="ct-email" placeholder="you@example.com" />
+                  </div>
+                  <span class="field-error" id="ct-email-err"></span>
+                </div>
+                <div class="form-group">
+                  <label for="ct-phone">Phone (optional)</label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-phone"></i>
+                    <input type="tel" id="ct-phone" placeholder="+91 00000 00000" />
+                  </div>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="ct-subject">Subject <span class="req-star">*</span></label>
+                <div class="input-wrap select-wrap">
+                  <i class="fa-solid fa-tag"></i>
+                  <select id="ct-subject">
+                    <option value="">Select subject</option>
+                    <option value="general">General Enquiry</option>
+                    <option value="partnership">Partnership / Collaboration</option>
+                    <option value="volunteer">Volunteer with Us</option>
+                    <option value="media">Media / Press</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <span class="field-error" id="ct-subject-err"></span>
+              </div>
+              <div class="form-group">
+                <label for="ct-message">Message <span class="req-star">*</span></label>
+                <div class="input-wrap textarea-wrap">
+                  <i class="fa-solid fa-message"></i>
+                  <textarea id="ct-message" rows="5" placeholder="Your message…"></textarea>
+                </div>
+                <span class="field-error" id="ct-message-err"></span>
+              </div>
+
+              <button type="submit" class="btn-submit">
+                <span>Send Message</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+
+            <!-- Success -->
+            <div class="form-success-full hidden" id="contactPageSuccess">
+              <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+              <h3>Message Sent!</h3>
+              <p>Thank you for reaching out. We've received your message and will get back to you within 24 hours.</p>
+              <div class="success-actions">
+                <a href="index.html" class="btn-primary">Go Home <i class="fa-solid fa-house"></i></a>
+                <button class="btn-outline" id="contactAnother">Send Another</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="faq-section">
+    <div class="container">
+      <p class="section-eyebrow" style="text-align:center" data-scroll-reveal>Common Questions</p>
+      <h2 class="section-heading" style="text-align:center;margin-bottom:3rem" data-scroll-reveal>FAQ</h2>
+      <div class="faq-grid">
+        <div class="faq-item" data-scroll-reveal>
+          <button class="faq-q" aria-expanded="false">
+            <span>Is Sweet Food free to use?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-a">
+            <p>Yes, completely free — for both donors and receivers. Sweet Food operates as a non-profit community initiative. There are no fees, ever.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-scroll-reveal>
+          <button class="faq-q" aria-expanded="false">
+            <span>How quickly will food be collected?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-a">
+            <p>Our volunteers typically reach you within 1–3 hours of a listing being confirmed. For pre-scheduled pickups, we arrive within your specified time window.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-scroll-reveal>
+          <button class="faq-q" aria-expanded="false">
+            <span>What types of food can I donate?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-a">
+            <p>Cooked meals, raw vegetables, fruits, bakery items, packaged goods — anything safe for consumption. Food should not be expired and should be properly stored.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-scroll-reveal>
+          <button class="faq-q" aria-expanded="false">
+            <span>How do receivers get verified?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-a">
+            <p>Every receiver organisation submits their registration documents, which our team verifies before adding them to the network. Spot-checks are also done periodically.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-scroll-reveal>
+          <button class="faq-q" aria-expanded="false">
+            <span>Can I volunteer with Sweet Food?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-a">
+            <p>Absolutely! We're always looking for volunteers — especially for food pickup and delivery. Contact us using the form above and select "Volunteer with Us" as the subject.</p>
+          </div>
+        </div>
+        <div class="faq-item" data-scroll-reveal>
+          <button class="faq-q" aria-expanded="false">
+            <span>Does Sweet Food operate outside Coimbatore?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-a">
+            <p>We currently operate across 28 cities in South India and are expanding quickly. Check our availability page to see if your area is covered, or contact us to bring Sweet Food to your city.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-logo"><div class="logo-icon small"><i class="fa-solid fa-seedling"></i></div><span>Sweet Food</span></div>
+      <p class="footer-tagline">Sharing warmth, one meal at a time.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="availability.html">Food Available</a>
+        <a href="add-food.html">Add Food</a><a href="enquiry.html">Enquiry</a><a href="contact.html">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2025 Sweet Food. All rights reserved. Made with <i class="fa-solid fa-heart" style="color:var(--coral)"></i> for those in need.</p>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" id="bottomNav">
+    <a href="index.html"        class="bn-item" data-nav="home">        <i class="fa-solid fa-house"></i><span>Home</span></a>
+    <a href="availability.html" class="bn-item" data-nav="availability"><i class="fa-solid fa-bowl-food"></i><span>Food</span></a>
+    <a href="add-food.html"     class="bn-item" data-nav="add-food">    <div class="bn-center-btn"><i class="fa-solid fa-plus"></i></div><span>Add</span></a>
+    <a href="enquiry.html"      class="bn-item" data-nav="enquiry">     <i class="fa-solid fa-hand-holding-heart"></i><span>Request</span></a>
+    <a href="contact.html"      class="bn-item" data-nav="contact">     <i class="fa-solid fa-envelope"></i><span>Contact</span></a>
+  </nav>
+
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About – Sweet Food</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="about">
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon"><i class="fa-solid fa-seedling"></i></div>
+      <span class="logo-text">Sweet Food</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"        class="nav-link" data-nav="home">Home</a></li>
+      <li><a href="about.html"        class="nav-link" data-nav="about">About</a></li>
+      <li><a href="availability.html" class="nav-link" data-nav="availability">Food Available</a></li>
+      <li><a href="add-food.html"     class="nav-link" data-nav="add-food">Add Food</a></li>
+      <li><a href="enquiry.html"      class="nav-link" data-nav="enquiry">Enquiry</a></li>
+      <li><a href="contact.html"      class="nav-link" data-nav="contact">Contact</a></li>
+    </ul>
+    <a href="add-food.html" class="nav-cta">Donate Food</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <button class="drawer-close" id="drawerClose"><i class="fa-solid fa-xmark"></i></button>
+    <ul>
+      <li><a href="index.html"        class="drawer-link">Home</a></li>
+      <li><a href="about.html"        class="drawer-link">About</a></li>
+      <li><a href="availability.html" class="drawer-link">Food Available</a></li>
+      <li><a href="add-food.html"     class="drawer-link">Add Food</a></li>
+      <li><a href="enquiry.html"      class="drawer-link">Enquiry</a></li>
+      <li><a href="contact.html"      class="drawer-link">Contact</a></li>
+    </ul>
+  </div>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content" data-scroll-reveal>
+      <p class="section-eyebrow" style="color:var(--amber-lt)">Our Story</p>
+      <h1 class="page-hero-title">Food is love.<br /><em>Share it freely.</em></h1>
+      <p class="page-hero-desc">Sweet Food was born from one simple belief — no meal should go to waste while a child goes hungry. We are the bridge between abundance and need.</p>
+    </div>
+    <div class="ph-deco">
+      <span class="ph-icon ph-i1"><i class="fa-solid fa-bowl-food"></i></span>
+      <span class="ph-icon ph-i2"><i class="fa-solid fa-heart"></i></span>
+      <span class="ph-icon ph-i3"><i class="fa-solid fa-leaf"></i></span>
+      <span class="ph-icon ph-i4"><i class="fa-solid fa-hand-holding-heart"></i></span>
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section class="about-mission">
+    <div class="container">
+      <div class="mission-grid">
+        <div class="mission-visual" data-scroll-reveal>
+          <div class="mv-card mv-c1">
+            <i class="fa-solid fa-seedling"></i>
+            <h4>Founded 2022</h4>
+            <p>Started with a single wedding's leftover food feeding 80 children in Coimbatore.</p>
+          </div>
+          <div class="mv-card mv-c2">
+            <i class="fa-solid fa-fire-flame-curved"></i>
+            <h4>Our Spark</h4>
+            <p>A simple question — <em>"What happens to all this food tomorrow?"</em> — became our mission.</p>
+          </div>
+          <div class="mv-glow"></div>
+        </div>
+        <div class="mission-text">
+          <p class="section-eyebrow" data-scroll-reveal>Why We Exist</p>
+          <h2 class="section-heading" data-scroll-reveal>Fighting waste.<br /><em>Feeding lives.</em></h2>
+          <p class="mission-body" data-scroll-reveal>India wastes approximately <strong>68 million tonnes</strong> of food every year — enough to feed every undernourished person in the country twice over. At the same time, millions of children in orphanages, elderly in care homes, and families in shelters go to bed hungry.</p>
+          <p class="mission-body" data-scroll-reveal>Sweet Food exists to close this gap. We operate as a community-driven food redistribution network, connecting surplus food from homes, events, restaurants, and markets directly to verified organisations that need it.</p>
+          <div class="mission-values" data-scroll-reveal>
+            <div class="mv-value"><i class="fa-solid fa-scale-balanced"></i><span>Zero profit. Full purpose.</span></div>
+            <div class="mv-value"><i class="fa-solid fa-people-group"></i><span>Community powered.</span></div>
+            <div class="mv-value"><i class="fa-solid fa-shield-halved"></i><span>100% verified receivers.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT NUMBERS -->
+  <section class="impact-section">
+    <div class="container">
+      <p class="section-eyebrow" style="text-align:center;color:var(--amber-lt)" data-scroll-reveal>Real Impact, Real People</p>
+      <h2 class="section-heading light" style="text-align:center;margin-bottom:3rem" data-scroll-reveal>Numbers that <em>matter</em></h2>
+      <div class="impact-grid">
+        <div class="impact-card" data-scroll-reveal><i class="fa-solid fa-bowl-food"></i><strong class="counter" data-target="12000" data-suffix="+">0</strong><span>Meals Shared</span></div>
+        <div class="impact-card" data-scroll-reveal><i class="fa-solid fa-people-group"></i><strong class="counter" data-target="340" data-suffix="+">0</strong><span>Partner Orgs</span></div>
+        <div class="impact-card" data-scroll-reveal><i class="fa-solid fa-location-dot"></i><strong class="counter" data-target="28">0</strong><span>Cities Active</span></div>
+        <div class="impact-card" data-scroll-reveal><i class="fa-solid fa-clock"></i><strong class="counter" data-target="2">0</strong><span>Avg. Hours to Deliver</span></div>
+        <div class="impact-card" data-scroll-reveal><i class="fa-solid fa-recycle"></i><strong class="counter" data-target="8500" data-suffix="+">0</strong><span>Kg Waste Prevented</span></div>
+        <div class="impact-card" data-scroll-reveal><i class="fa-solid fa-star"></i><strong class="counter" data-target="98" data-suffix="%">0</strong><span>Satisfaction Rate</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS TIMELINE -->
+  <section class="how-works">
+    <div class="container">
+      <p class="section-eyebrow" style="text-align:center" data-scroll-reveal>The Process</p>
+      <h2 class="section-heading" style="text-align:center;margin-bottom:4rem" data-scroll-reveal>Simple steps, <em>big impact</em></h2>
+      <div class="timeline">
+        <div class="tl-item" data-scroll-reveal>
+          <div class="tl-bubble"><div class="tl-num">01</div><div class="tl-icon"><i class="fa-solid fa-utensils"></i></div></div>
+          <div class="tl-content">
+            <h3>Donor Lists Food</h3>
+            <p>A home cook, event organiser, or restaurant notices surplus food. They fill our quick Add Food form — takes under 2 minutes — with food type, quantity, and pickup time.</p>
+          </div>
+        </div>
+        <div class="tl-item" data-scroll-reveal>
+          <div class="tl-bubble"><div class="tl-num">02</div><div class="tl-icon"><i class="fa-solid fa-magnifying-glass-location"></i></div></div>
+          <div class="tl-content">
+            <h3>Smart Matching</h3>
+            <p>Our system finds the closest verified receiver organisation based on quantity, food type, and receiver capacity.</p>
+          </div>
+        </div>
+        <div class="tl-item" data-scroll-reveal>
+          <div class="tl-bubble"><div class="tl-num">03</div><div class="tl-icon"><i class="fa-solid fa-truck-fast"></i></div></div>
+          <div class="tl-content">
+            <h3>Volunteer Picks Up</h3>
+            <p>A trained Sweet Food volunteer collects the food from the donor. All food is inspected for safety and packed hygienically before transport.</p>
+          </div>
+        </div>
+        <div class="tl-item" data-scroll-reveal>
+          <div class="tl-bubble"><div class="tl-num">04</div><div class="tl-icon"><i class="fa-solid fa-heart-circle-check"></i></div></div>
+          <div class="tl-content">
+            <h3>Delivered with Dignity</h3>
+            <p>Food is delivered fresh and safe to the receiver. Both donor and receiver get a digital confirmation receipt.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO WE SERVE -->
+  <section class="who-serve">
+    <div class="container">
+      <p class="section-eyebrow" style="text-align:center" data-scroll-reveal>Our Community</p>
+      <h2 class="section-heading" style="text-align:center;margin-bottom:3rem" data-scroll-reveal>Who we <em>connect</em></h2>
+      <div class="serve-grid">
+        <div class="serve-card" data-scroll-reveal>
+          <div class="serve-img donor-bg"><i class="fa-solid fa-gift"></i></div>
+          <h3>Food Donors</h3>
+          <ul class="serve-list">
+            <li><i class="fa-solid fa-check"></i>Homes &amp; families</li>
+            <li><i class="fa-solid fa-check"></i>Wedding &amp; event venues</li>
+            <li><i class="fa-solid fa-check"></i>Restaurants &amp; canteens</li>
+            <li><i class="fa-solid fa-check"></i>Bakeries &amp; sweet shops</li>
+            <li><i class="fa-solid fa-check"></i>Markets &amp; grocery stores</li>
+          </ul>
+          <a href="add-food.html" class="btn-primary" style="margin-top:auto">List Food Now <i class="fa-solid fa-plus"></i></a>
+        </div>
+        <div class="serve-card serve-middle" data-scroll-reveal>
+          <div class="serve-center-icon"><i class="fa-solid fa-arrows-left-right"></i></div>
+          <p class="serve-bridge">Sweet Food bridges the gap</p>
+          <div class="serve-bridge-stats">
+            <span><strong>2hr</strong> avg. delivery</span>
+            <span><strong>Free</strong> pickup</span>
+          </div>
+        </div>
+        <div class="serve-card" data-scroll-reveal>
+          <div class="serve-img receiver-bg"><i class="fa-solid fa-house-heart"></i></div>
+          <h3>Food Receivers</h3>
+          <ul class="serve-list">
+            <li><i class="fa-solid fa-check"></i>Orphanages &amp; children's homes</li>
+            <li><i class="fa-solid fa-check"></i>Old-age homes</li>
+            <li><i class="fa-solid fa-check"></i>Night shelters</li>
+            <li><i class="fa-solid fa-check"></i>NGOs &amp; charities</li>
+            <li><i class="fa-solid fa-check"></i>Community kitchens</li>
+          </ul>
+          <a href="enquiry.html" class="btn-outline" style="margin-top:auto">Request Food <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-inner" data-scroll-reveal>
+        <div>
+          <h2 class="section-heading light">Ready to make <em>a difference?</em></h2>
+          <p style="color:rgba(255,248,240,.7);margin-top:.8rem">Join 340+ organisations and thousands of donors who are changing lives one meal at a time.</p>
+        </div>
+        <div class="cta-buttons">
+          <a href="add-food.html"     class="btn-primary">Share Food <i class="fa-solid fa-seedling"></i></a>
+          <a href="availability.html" class="btn-ghost">View Listings <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-logo"><div class="logo-icon small"><i class="fa-solid fa-seedling"></i></div><span>Sweet Food</span></div>
+      <p class="footer-tagline">Sharing warmth, one meal at a time.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="availability.html">Food Available</a>
+        <a href="add-food.html">Add Food</a><a href="enquiry.html">Enquiry</a><a href="contact.html">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2025 Sweet Food. All rights reserved. Made with <i class="fa-solid fa-heart" style="color:var(--coral)"></i> for those in need.</p>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" id="bottomNav">
+    <a href="index.html"        class="bn-item" data-nav="home">        <i class="fa-solid fa-house"></i><span>Home</span></a>
+    <a href="availability.html" class="bn-item" data-nav="availability"><i class="fa-solid fa-bowl-food"></i><span>Food</span></a>
+    <a href="add-food.html"     class="bn-item" data-nav="add-food">    <div class="bn-center-btn"><i class="fa-solid fa-plus"></i></div><span>Add</span></a>
+    <a href="enquiry.html"      class="bn-item" data-nav="enquiry">     <i class="fa-solid fa-hand-holding-heart"></i><span>Request</span></a>
+    <a href="contact.html"      class="bn-item" data-nav="contact">     <i class="fa-solid fa-envelope"></i><span>Contact</span></a>
+  </nav>
+
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

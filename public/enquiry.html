@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enquiry – Sweet Food</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="enquiry">
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon"><i class="fa-solid fa-seedling"></i></div>
+      <span class="logo-text">Sweet Food</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"        class="nav-link" data-nav="home">Home</a></li>
+      <li><a href="about.html"        class="nav-link" data-nav="about">About</a></li>
+      <li><a href="availability.html" class="nav-link" data-nav="availability">Food Available</a></li>
+      <li><a href="add-food.html"     class="nav-link" data-nav="add-food">Add Food</a></li>
+      <li><a href="enquiry.html"      class="nav-link" data-nav="enquiry">Enquiry</a></li>
+      <li><a href="contact.html"      class="nav-link" data-nav="contact">Contact</a></li>
+    </ul>
+    <a href="add-food.html" class="nav-cta">Donate Food</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <button class="drawer-close" id="drawerClose"><i class="fa-solid fa-xmark"></i></button>
+    <ul>
+      <li><a href="index.html"        class="drawer-link">Home</a></li>
+      <li><a href="about.html"        class="drawer-link">About</a></li>
+      <li><a href="availability.html" class="drawer-link">Food Available</a></li>
+      <li><a href="add-food.html"     class="drawer-link">Add Food</a></li>
+      <li><a href="enquiry.html"      class="drawer-link">Enquiry</a></li>
+      <li><a href="contact.html"      class="drawer-link">Contact</a></li>
+    </ul>
+  </div>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero page-hero-sm">
+    <div class="page-hero-content">
+      <p class="section-eyebrow" style="color:var(--amber-lt)">Request Food</p>
+      <h1 class="page-hero-title">Need food for your<br /><em>organisation?</em></h1>
+      <p class="page-hero-desc">Send us an enquiry and we'll match you with a nearby donor. We serve orphanages, old-age homes, shelters, and NGOs.</p>
+    </div>
+    <div class="ph-deco">
+      <span class="ph-icon ph-i1"><i class="fa-solid fa-house-heart"></i></span>
+      <span class="ph-icon ph-i2"><i class="fa-solid fa-heart"></i></span>
+      <span class="ph-icon ph-i3"><i class="fa-solid fa-people-group"></i></span>
+      <span class="ph-icon ph-i4"><i class="fa-solid fa-hand-holding-heart"></i></span>
+    </div>
+  </section>
+
+  <!-- PRE-FILL NOTICE (shown when coming from food card) -->
+  <div class="prefill-notice hidden" id="prefillNotice">
+    <div class="container">
+      <div class="prefill-inner">
+        <i class="fa-solid fa-circle-info"></i>
+        <p>You're requesting: <strong id="prefillFoodName"></strong> — form pre-filled below.</p>
+        <button id="prefillClear"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FORM SECTION -->
+  <section class="form-page-section">
+    <div class="container">
+      <div class="form-page-layout">
+
+        <!-- LEFT: info panel -->
+        <div class="form-info-panel" data-scroll-reveal>
+          <h3>Who can request food?</h3>
+          <div class="fip-item">
+            <div class="fip-icon receiver-icon"><i class="fa-solid fa-child"></i></div>
+            <div><h4>Orphanages</h4><p>Children's homes and orphanages with verified registration.</p></div>
+          </div>
+          <div class="fip-item">
+            <div class="fip-icon receiver-icon"><i class="fa-solid fa-person-cane"></i></div>
+            <div><h4>Old-Age Homes</h4><p>Senior care facilities that serve meals regularly.</p></div>
+          </div>
+          <div class="fip-item">
+            <div class="fip-icon receiver-icon"><i class="fa-solid fa-house"></i></div>
+            <div><h4>Shelters &amp; NGOs</h4><p>Night shelters, community kitchens, and registered NGOs.</p></div>
+          </div>
+          <div class="fip-item">
+            <div class="fip-icon receiver-icon"><i class="fa-solid fa-people-group"></i></div>
+            <div><h4>Community Programmes</h4><p>Feeding programmes serving vulnerable populations.</p></div>
+          </div>
+
+          <!-- How long notice -->
+          <div class="fip-tips receiver-tips">
+            <h4><i class="fa-solid fa-clock"></i> Response Times</h4>
+            <ul>
+              <li><strong>Urgent (same day):</strong> 2–3 hours</li>
+              <li><strong>Next day:</strong> Within 12 hours</li>
+              <li><strong>Scheduled:</strong> Confirmed 24hrs ahead</li>
+            </ul>
+          </div>
+
+          <!-- View available food link -->
+          <a href="availability.html" class="fip-browse-link">
+            <i class="fa-solid fa-bowl-food"></i>
+            Browse available food listings
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- RIGHT: form -->
+        <div class="form-card" data-scroll-reveal>
+          <div class="form-card-header">
+            <div class="form-card-icon receiver-bg-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+            <div>
+              <h2>Food Request Form</h2>
+              <p>Fields marked <span class="req-star">*</span> are required</p>
+            </div>
+          </div>
+
+          <form id="enquiryForm" novalidate>
+
+            <!-- About you -->
+            <div class="form-section-label">
+              <span class="fs-num">1</span> Your Organisation
+            </div>
+            <div class="form-group">
+              <label for="eq-name">Organisation / Person Name <span class="req-star">*</span></label>
+              <div class="input-wrap">
+                <i class="fa-solid fa-building"></i>
+                <input type="text" id="eq-name" placeholder="Name of your organisation" />
+              </div>
+              <span class="field-error" id="eq-name-err"></span>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="eq-contact">Contact Number <span class="req-star">*</span></label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-phone"></i>
+                  <input type="tel" id="eq-contact" placeholder="+91 00000 00000" />
+                </div>
+                <span class="field-error" id="eq-contact-err"></span>
+              </div>
+              <div class="form-group">
+                <label for="eq-type">Organisation Type</label>
+                <div class="input-wrap select-wrap">
+                  <i class="fa-solid fa-tag"></i>
+                  <select id="eq-type">
+                    <option value="">Select type</option>
+                    <option value="orphanage">Orphanage</option>
+                    <option value="old-age-home">Old-Age Home</option>
+                    <option value="shelter">Night Shelter</option>
+                    <option value="ngo">NGO / Charity</option>
+                    <option value="community">Community Kitchen</option>
+                    <option value="individual">Individual in Need</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Food Needs -->
+            <div class="form-section-label">
+              <span class="fs-num">2</span> Food Requirements
+            </div>
+            <div class="form-group">
+              <label for="eq-location">Required Location / Area <span class="req-star">*</span></label>
+              <div class="input-wrap">
+                <i class="fa-solid fa-location-dot"></i>
+                <input type="text" id="eq-location" placeholder="Your area or nearest landmark, City" />
+              </div>
+              <span class="field-error" id="eq-location-err"></span>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="eq-people">Number of People to Feed <span class="req-star">*</span></label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-people-group"></i>
+                  <input type="number" id="eq-people" placeholder="No. of people" min="1" />
+                </div>
+                <span class="field-error" id="eq-people-err"></span>
+              </div>
+              <div class="form-group">
+                <label for="eq-foodref">Food Item (if specific)</label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-utensils"></i>
+                  <input type="text" id="eq-foodref" placeholder="e.g. Cooked rice, Vegetables…" />
+                </div>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="eq-urgency">Urgency</label>
+                <div class="input-wrap select-wrap">
+                  <i class="fa-solid fa-bolt"></i>
+                  <select id="eq-urgency">
+                    <option value="today">Today (urgent)</option>
+                    <option value="tomorrow">Tomorrow</option>
+                    <option value="this-week">This Week</option>
+                    <option value="regular">Regular / Recurring</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="eq-diet">Dietary Preference</label>
+                <div class="input-wrap select-wrap">
+                  <i class="fa-solid fa-leaf"></i>
+                  <select id="eq-diet">
+                    <option value="any">Any</option>
+                    <option value="veg">Vegetarian Only</option>
+                    <option value="nonveg">Non-Vegetarian OK</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Message -->
+            <div class="form-section-label">
+              <span class="fs-num">3</span> Message
+            </div>
+            <div class="form-group">
+              <label for="eq-message">Additional Message <span class="req-star">*</span></label>
+              <div class="input-wrap textarea-wrap">
+                <i class="fa-solid fa-message"></i>
+                <textarea id="eq-message" rows="4" placeholder="Describe your situation, specific needs, timing, or any other relevant details…"></textarea>
+              </div>
+              <span class="field-error" id="eq-message-err"></span>
+            </div>
+
+            <button type="submit" class="btn-submit receiver-submit" id="enquirySubmit">
+              <span>Submit Request</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+          </form>
+
+          <!-- Success State -->
+          <div class="form-success-full hidden" id="enquirySuccess">
+            <div class="success-icon receiver-success-icon"><i class="fa-solid fa-heart-circle-check"></i></div>
+            <h3>Request Received!</h3>
+            <p>We've received your food request and will match you with a donor in your area. Expect a call within 2 hours for urgent requests.</p>
+            <p class="success-ref">Reference: <strong id="enquiryRef"></strong></p>
+            <div class="success-actions">
+              <a href="availability.html" class="btn-primary">Browse Available Food <i class="fa-solid fa-arrow-right"></i></a>
+              <button class="btn-outline" id="sendAnother">Send Another</button>
+            </div>
+          </div>
+
+        </div><!-- /form-card -->
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-logo"><div class="logo-icon small"><i class="fa-solid fa-seedling"></i></div><span>Sweet Food</span></div>
+      <p class="footer-tagline">Sharing warmth, one meal at a time.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="availability.html">Food Available</a>
+        <a href="add-food.html">Add Food</a><a href="enquiry.html">Enquiry</a><a href="contact.html">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2025 Sweet Food. All rights reserved. Made with <i class="fa-solid fa-heart" style="color:var(--coral)"></i> for those in need.</p>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" id="bottomNav">
+    <a href="index.html"        class="bn-item" data-nav="home">        <i class="fa-solid fa-house"></i><span>Home</span></a>
+    <a href="availability.html" class="bn-item" data-nav="availability"><i class="fa-solid fa-bowl-food"></i><span>Food</span></a>
+    <a href="add-food.html"     class="bn-item" data-nav="add-food">    <div class="bn-center-btn"><i class="fa-solid fa-plus"></i></div><span>Add</span></a>
+    <a href="enquiry.html"      class="bn-item" data-nav="enquiry">     <i class="fa-solid fa-hand-holding-heart"></i><span>Request</span></a>
+    <a href="contact.html"      class="bn-item" data-nav="contact">     <i class="fa-solid fa-envelope"></i><span>Contact</span></a>
+  </nav>
+
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
